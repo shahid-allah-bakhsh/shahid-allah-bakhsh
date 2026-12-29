@@ -29,9 +29,16 @@ This paper presents PQC-E2E-CA, a framework for evaluating post-quantum and hybr
 - **[A Secure Dockerized Architecture Using IIoT Sensors Predicting Machine Health and Maintenance](https://doi.org/10.1201/9781003614197-19)**, CRC Press, 2025
 - **[Enhancing IoT network security through deep learning-powered Intrusion Detection System](https://doi.org/10.1016/j.iot.2023.100936)**, *Internet of Things*, 2023
 
-## Tools
+## Tools and methods
 
-Python · OpenSSH (Open Quantum Safe build) · OpenSSL · Linux `tc netem` · Docker
+| Area | Used in my published work |
+| --- | --- |
+| Post-quantum cryptography | ML-KEM, ML-DSA, hybrid key exchange, OpenSSH (Open Quantum Safe build), OpenSSL |
+| Programming and machine learning | Python, Jupyter Notebook, Anaconda, Keras, scikit-learn, pandas-profiling |
+| Models and methods | FFNN, DNN, LSTM, random neural networks, XGBoost, KNN, ensemble learning, SMOTE, domain adversarial learning |
+| Network traffic and testing | CICFlowMeter, DNP3 parser, Linux `tc netem`, Ubuntu virtual machines |
+| IoT and deployment | ESP32, MQTT, Apache Kafka, Docker, SSL certificates |
+| Datasets | CIC IoT 2022, DNP3 intrusion detection, Smoke Detection (Kaggle) |
 
 ## Education
 
