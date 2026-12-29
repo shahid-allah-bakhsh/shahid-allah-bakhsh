@@ -23,6 +23,7 @@ This paper presents PQC-E2E-CA, a framework for evaluating post-quantum and hybr
 
 ## Other publications
 
+- **[Domain Adversarial Learning with Structural Feature Harmonization for Encrypted IoT/IIoT Traffic Classification](https://doi.org/10.1007/978-981-92-8113-8_25)**, *Neural Information Processing*, CCIS, Springer, 2026
 - **[Enhancing Security in DNP3 Communication for Smart Grids: A Segmented Neural Network Approach](https://doi.org/10.1109/ACCESS.2025.3580507)**, *IEEE Access*, 2025
 - **[Optimizing Fire Safety: Reducing False Alarms Using Advanced Machine Learning Techniques](https://doi.org/10.1007/978-3-031-91235-1_35)**, SMARTTECH 2024, Springer, 2025
 - **[A Secure Dockerized Architecture Using IIoT Sensors Predicting Machine Health and Maintenance](https://doi.org/10.1201/9781003614197-19)**, CRC Press, 2025
